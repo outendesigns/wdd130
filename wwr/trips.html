@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to Rapids Whitewater Rafting! The home of the most extreme rapids and fun times. Use this page to contact us for any inquiries!">
+    <meta name="author" content="Eric Outen" />
+    <link rel="stylesheet" href="styles/rafting.css">
+    <title>Trips ≈ Rapids Whitewater Rafting</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Londrina+Shadow&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="fixed-position" id="header-nav">
+        <img id="header-logo-image" src="images/logo.jpeg" alt="White Water Rafting Logo">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="home-spacer"></div>
+    <div class="spacer"></div>
+    <main>
+        <section class="trip-description">
+            <h1>Scenic Family Float (Beginner — Class I-II)</h1>
+            <h2>Half-Day | ~2.5 Hours on the Water | Ages 5+ | No Experience Needed</h2>
+            <div class="flex-container">
+                <p>Looking for the perfect introduction to whitewater rafting? Our Scenic Family Float blends gentle, splashy ripples with calm stretches of crystal-clear river, making it ideal for families with young kids, first-timers, and anyone wanting a laid-back day outdoors. As you drift through lush canyon walls and forested banks, your guide will point out local wildlife, share stories of the river's history, and give everyone a chance to paddle at a relaxed pace. Midway through the trip, we'll pull ashore at a quiet riverside beach for snacks and a quick swim before floating smoothly to the takeout.</p>
+                <img src="images/adventure_awaits/adventure_awaits_05.jpg">
+            </div>
+        </section>
+        <section class="trip-description">
+            <h1>Canyon Rush Express (Intermediate — Class III)</h1>
+            <h2>Half-Day | ~3.5 Hours on the Water | Ages 10+ | Beginner-Friendly with Big Thrills</h2>
+            <div class="flex-container">
+                <p>Short on time but hungry for excitement? The Canyon Rush Express packs non-stop wave trains, technical boulder gardens, and heart-pounding Class III rapids into an action-packed half-day run. After a thorough safety briefing and paddle warm-up on calm water, your crew will charge straight into named rapids like Devil's Staircase and Thunder Alley, where teamwork and quick strokes keep you riding high through walls of whitewater. Between the big drops, catch your breath in swirling eddies and soak up towering canyon views before finishing strong at our riverside basecamp.</p>
+                <img src="images/adventure_awaits/adventure_awaits_02.jpg">
+            </div>
+        </section>
+        <section class="trip-description">
+            <h1>The Full-Day Gauntlet (Advanced — Class IV)</h1>
+            <h2>Full-Day | ~6 Hours on the Water | Ages 15+ | Prior Experience Recommended</h2>
+            <div class="flex-container">
+                <p>Built for adrenaline junkies and seasoned paddlers, The Full-Day Gauntlet takes you deep into our wildest, most remote river gorge for an unforgettable endurance run. You'll navigate steep drops, roaring hydraulics, and technical Class IV chutes that demand sharp focus, fast paddle commands, and full-crew coordination. Halfway down the gorge, we'll pull into a secluded cove for a freshly prepared riverside deli lunch before tackling the river's steepest, most famous back-to-back rapids in the afternoon. Expect big water, soaked gear, and unmatched bragging rights when you step off the raft.</p>
+                <img src="images/adventure_awaits/adventure_awaits_01.jpg">
+            </div>
+        </section>
+        <section class="call-to-action">
+            <img src="images/adventure_awaits/adventure_awaits_02.jpg">
+            <div id="book-items">
+                <p>Have questions about our river trips, group rates, or what to bring? Reach out to our team. We're happy to help plan your perfect day on the water!</p>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </section>
+        <section class="trips-table">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Trip Name</th>
+                        <th>Difficulty</th>
+                        <th>Duration</th>
+                        <th>Minimum Age</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Scenic Family Float</td>
+                        <td>Beginner (Class I–II)</td>
+                        <td>2.5 Hours</td>
+                        <td>5+</td>
+                        <td>$65</td>
+                    </tr>
+                    <tr>
+                        <td>Canyon Rush Express</td>
+                        <td>Intermediate (Class III)</td>
+                        <td>3.5 Hours</td>
+                        <td>10+</td>
+                        <td>$95</td>
+                    </tr>
+                    <tr>
+                        <td>The Full-Day Gauntlet</td>
+                        <td>Advanced (Class IV)</td>
+                        <td>6 Hours</td>
+                        <td>15+</td>
+                        <td>$145</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+    </main>
+    <footer>
+        <p>&copy;2026 ≈ Rapids Whitewater Rafting ≈ Eric Outen</p>
+        <nav class="socialmedia">
+            <a href="https://facebook.com">
+                <img src="images/facebook.png" alt="Facebook">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="images/linkedin.png" alt="LinkedIn">
+            </a>
+            <a href="https://instagram.com">
+                <img src="images/instagram.png" alt="Instagram">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+<script type="text/javascript">
+    window.addEventListener("scroll", () => {
+        const verticalScroll = window.scrollY;
+        let baseHeight = 200;
+        let logo = document.getElementById("header-logo-image");
+        console.log(`Y: ${verticalScroll}`);
+
+        if (verticalScroll <= 200) {
+            logo.style.height = (baseHeight - (verticalScroll / 2)) + "px";
+        }
+    }, { passive: true });
+</script>
+
+</html>

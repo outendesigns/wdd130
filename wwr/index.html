@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to Rapids Whitewater Rafting! The home of the most extreme rapids and fun times. Use this page to contact us for any inquiries!">
+    <meta name="author" content="Eric Outen" />
+    <link rel="stylesheet" href="styles/rafting.css">
+    <title>Home ≈ Rapids Whitewater Rafting</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Londrina+Shadow&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="fixed-position" id="header-nav">
+        <img id="header-logo-image" src="images/logo.jpeg" alt="White Water Rafting Logo">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="home-spacer"></div>
+    <section id="home-hero-img">
+        <div class="header-overlay">
+            <h1>Adventure Awaits!</h1>
+            <p>Grab your paddle and feel the rush of roaring rapids as you carve through unforgettable river canyons. Whether you're a first-timer or a seasoned thrill-seeker, our expert guides lead you safely into the heart of the action. Book your whitewater adventure today and make a splash you'll never forget!</p>
+            <a href="trips.html">Join Us!</a>
+        </div>
+        <img src="images/home_hero_image.jpg" alt="whitewater rafting" />
+    </section>
+
+    <main>
+        <section class="home-grid-images">
+            <figure>
+                <img src="images/home_01.jpg" alt="Rapids">
+                <div class="rapids-icon"></div>
+                <figcaption>Rapids</figcaption>
+            </figure>
+            <div>
+                <figure>
+                    <img src="images/home_02.jpg" alt="Outdoors">
+                    <div class="tent-icon"></div>
+                    <figcaption>Outdoors</figcaption>
+                </figure>
+
+            </div>
+            <figure>
+                <img src="images/home_03.jpg" alt="Adventure">
+                <div class="adventure-icon"></div>
+                <figcaption>Adventures</figcaption>
+            </figure>
+        </section>
+        <section class="call-to-action">
+            <img src="images/adventure_awaits/adventure_awaits_04.jpg">
+            <div id="book-items">
+                <p>Tackle roaring rapids with our expert guides on an unforgettable river adventure. Spots fill fast—explore our trips and lock in your date today!</p>
+                <a href="trips.html">Book your Trip</a>
+            </div>
+        </section>
+        <section class="newsletter-signup">
+            <h2>STAY UP TO DATE</h2>
+            <form>
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email">
+
+                <button type="submit">Sign Up!</button>
+            </form>
+        </section>
+    </main>
+
+
+    <footer>
+        <p>&copy;2026 ≈ Rapids Whitewater Rafting ≈ Eric Outen</p>
+        <nav class="socialmedia">
+            <a href="https://facebook.com">
+                <img src="images/facebook.png" alt="Facebook">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="images/linkedin.png" alt="LinkedIn">
+            </a>
+            <a href="https://instagram.com">
+                <img src="images/instagram.png" alt="Instagram">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+<script type="text/javascript">
+    window.addEventListener("scroll", () => {
+        const verticalScroll = window.scrollY;
+        let baseHeight = 200;
+        let logo = document.getElementById("header-logo-image");
+        console.log(`Y: ${verticalScroll}`);
+
+        if (verticalScroll <= 200) {
+            logo.style.height = (baseHeight - (verticalScroll / 2)) + "px";
+        }
+    }, { passive: true });
+</script>
+
+</html>

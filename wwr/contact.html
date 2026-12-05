@@ -11,8 +11,8 @@
 </head>
 
 <body>
-    <header>
-        <img src="images/logo.jpeg" alt="White Water Rafting Logo">
+    <header class="fixed-position" id="header-nav">
+        <img id="header-logo-image" src="images/logo.jpeg" alt="White Water Rafting Logo">
         <nav>
             <ul>
                 <li><a href="index.html">Home</a></li>
@@ -22,6 +22,8 @@
             </ul>
         </nav>
     </header>
+    <div class="home-spacer"></div>
+    <div class="spacer"></div>
 
     <main>
         <section class="contact-address">
@@ -34,7 +36,8 @@
         <section>
             <div class="flex-container">
                 <div id="map">
-                    <img src="images/map.jpg" alt="map of location" />
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10140.561489563177!2d-116.11063534660104!3d44.08451719953897!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x54af15a9735beec7%3A0x1343ba73daadddf7!2sBear%20Valley%20River%20Co!5e0!3m2!1sen!2suk!4v1796120875587!5m2!1sen!2suk" width="420" height="420" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
                 </div>
                 <div>
                     <div id="contact-form">
@@ -136,5 +139,17 @@
         </nav>
     </footer>
 </body>
+<script type="text/javascript">
+    window.addEventListener("scroll", () => {
+        const verticalScroll = window.scrollY;
+        let baseHeight = 200;
+        let logo = document.getElementById("header-logo-image");
+        console.log(`Y: ${verticalScroll}`);
+
+        if (verticalScroll <= 200) {
+            logo.style.height = (baseHeight - (verticalScroll / 2)) + "px";
+        }
+    }, { passive: true });
+</script>
 
 </html>
