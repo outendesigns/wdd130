@@ -451,33 +451,3 @@ section h2 {
         color: white;
     }
 }
-
-.rapids-icon {
-    width: 32px;
-    height: 32px;
-    margin: 5px auto;
-    background-color: var(--secondary-color);
-    /* Exact target color */
-    -webkit-mask: url("black-icon.png") no-repeat center / contain;
-    mask: url("../images/home_icons/rowboat.png") no-repeat center / contain;
-}
-
-.tent-icon {
-    width: 32px;
-    height: 32px;
-    margin: 5px auto;
-    background-color: var(--secondary-color);
-    /* Exact target color */
-    -webkit-mask: url("black-icon.png") no-repeat center / contain;
-    mask: url("../images/home_icons/tent.png") no-repeat center / contain;
-}
-
-.adventure-icon {
-    width: 32px;
-    height: 32px;
-    margin: 5px auto;
-    background-color: var(--secondary-color);
-    /* Exact target color */
-    -webkit-mask: url("black-icon.png") no-repeat center / contain;
-    mask: url("../images/home_icons/location.png") no-repeat center / contain;
-}
